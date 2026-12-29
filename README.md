@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/0002-add-two-numbers) |
 | [3894-traffic-signal-color](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
@@ -13,4 +14,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/3894-traffic-signal-color) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
