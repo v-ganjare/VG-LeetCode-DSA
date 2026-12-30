@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
@@ -22,4 +23,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/0002-add-two-numbers) |
+## Array
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
+## Hash Table
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
