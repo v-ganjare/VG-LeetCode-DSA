@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/0020-valid-parentheses) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/3894-traffic-signal-color) |
 ## Simulation
@@ -35,4 +36,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
