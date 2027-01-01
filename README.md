@@ -44,4 +44,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/0020-valid-parentheses) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
