@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/0020-valid-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/3894-traffic-signal-color) |
 ## Simulation
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/v-ganjare/VG-LeetCode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Counting
 |  |
